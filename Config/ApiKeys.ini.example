@@ -1,0 +1,8 @@
+﻿==========================================================
+ GhostRestaurant API 키 설정 파일 (소스 코드에 키를 넣지 않기 위함)
+- 키를 새로 발급받으면 = 뒤의 값만 교체하기. (따옴표 없이)
+- 패키징한 게임: <패키지폴더>\GhostRestaurant\Config\ApiKeys.ini 로 복사
+==========================================================
+[Keys]
+OpenWeatherMap=<OpenWeatherMap API KEY>
+OpenAI=<OpenAI API KEY>
